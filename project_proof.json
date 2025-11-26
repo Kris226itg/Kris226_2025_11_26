@@ -1,0 +1,16 @@
+{
+    "timestamp": "2025-11-26T11:33:21.909342",
+    "project_folder": "C:\\Users\\kluci\\OneDrive\\Plocha\\programy\\Kris226_2025_11_26",
+    "project_folder_hash": "77670813cea6b134757b3cc66b25e58a4e25323163f0ff8630b065df818398d6",
+    "python_executable": "C:\\Users\\kluci\\OneDrive\\Plocha\\programy\\Kris226_2025_11_26\\venv\\Scripts\\python.exe",
+    "python_version": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+    "public_ip": "195.39.44.178",
+    "local_ip": "172.16.2.80",
+    "unique_token": "8fd4c841f0b3f162f523993d3561b9182634d69a75c0f993d1833c1273b5b57f",
+    "system_info": {
+        "os": "Windows",
+        "os_version": "10.0.26100",
+        "machine": "AMD64",
+        "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+    }
+}
